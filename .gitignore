@@ -1,0 +1,12 @@
+*.mov
+__pycache__/
+temp_test/
+test_check/
+.DS_Store
+extract_frames.py
+test_pairs.py
+pano_core.py
+exp_outputs/*
+!exp_outputs/results.json
+!exp_outputs/E6_band_*.jpg
+!exp_outputs/E9_set2_failure.jpg

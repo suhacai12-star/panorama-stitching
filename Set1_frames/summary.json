@@ -1,0 +1,56 @@
+{
+  "video": "Pano.mp4",
+  "set": 1,
+  "fps": 30.0,
+  "frames": 652,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "hfov_deg_assumed": 70.0,
+  "sweep_deg_estimate": 71.2,
+  "pan_speed_deg_per_s": {
+    "median": 3.23,
+    "p90": 4.78,
+    "max": 10.28
+  },
+  "sharpness_median": 1378.7,
+  "sharp_frames": 652,
+  "selection": {
+    "mode": "overlap 0.6",
+    "chosen_src_frames": [
+      6,
+      268,
+      486,
+      648
+    ]
+  },
+  "long_side": 1280,
+  "saved": [
+    {
+      "file": "frame_000.jpg",
+      "src_frame": 6,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "frame_001.jpg",
+      "src_frame": 268,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "frame_002.jpg",
+      "src_frame": 486,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "file": "frame_003.jpg",
+      "src_frame": 648,
+      "width": 1280,
+      "height": 720
+    }
+  ],
+  "warnings": []
+}
