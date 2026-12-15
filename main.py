@@ -1051,9 +1051,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Panorama Stitching Full Experiment Suite")
     parser.add_argument("--exp", type=str, default="all",
                         help="실행할 실험 선택: all, E1, E2, E3, E4, E5_E8, E7, E9")
-    parser.add_argument("--set1_dir", type=str, default=".", help="Set 1 프레임 폴더 경로")
-    parser.add_argument("--set2_dir", type=str, default="./set2", help="Set 2 프레임 폴더 경로")
-    parser.add_argument("--video", type=str, default="", help="E7용 Set 1 원본 비디오 경로")
+    parser.add_argument("--set1_dir", type=str, default="./Set1_frames", help="Set 1 프레임 폴더 경로")
+    parser.add_argument("--set2_dir", type=str, default="./Set2_frames", help="Set 2 프레임 폴더 경로")
+    parser.add_argument("--video", type=str, default="./Set1.mp4", help="E7용 Set 1 원본 비디오 경로")
     parser.add_argument("--all_frames_dir", type=str, default="", help="E7용 Set 1 전체 프레임 폴더 경로")
     parser.add_argument("--checkpoints", type=str, default="checkpoints.json", help="수동 대응점 JSON 경로")
     parser.add_argument("--out_dir", type=str, default="./exp_outputs", help="결과 저장 폴더")
